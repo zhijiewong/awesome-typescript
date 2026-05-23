@@ -198,6 +198,7 @@ Please take a quick look at the [contribution guidelines](/contributing.md) firs
 * [pompelmi](https://github.com/pompelmi/pompelmi) - File-upload malware scanning for Node.js to help prevent Remote File Inclusion (RFI), with adapters for Express, Koa, and Next.js
 * [codables](https://codableslib.com/) - Decorators based, declarative, type-rich JSON (de)serializer able to handle almost any data type
 * [Rev-dep](https://github.com/jayu/rev-dep) - Trace imports, identify circular dependencies, find unused code, clean node modules — all from a blazing-fast CLI.
+* [Pilates](https://github.com/pilatesjs/pilates) - Pure-TypeScript flex layout engine for terminal UIs. Zero runtime deps. Faster than WASM Yoga across the 9-scenario benchmark suite.
 
 ## Types
 * [jsonup](https://github.com/tani/jsonup) - Compile-time JSON parser
